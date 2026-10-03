@@ -40,12 +40,11 @@ Bootstrap CSS controls how the navigation looks at each breakpoint, while React 
 
 The screenshots below show the wide layout, narrow layout with the menu closed, and narrow layout with the vertical menu open.
 
-<img width="1710" height="1112" alt="Screenshot 2026-10-02 at 9 01 30 PM" src="https://github.com/user-attachments/assets/a82
-
-<img width="489" height="916" alt="Screenshot 2026-10-02 at 9 03 38 PM" src="https://github.com/user-attachments/assets/87d8d69b-3ef6-4f0a-bfe9-dbbaf0ee06ea" />
-64ed6-bfa2-42da-bca0-24b2856c29f8" />
 
 
-<img width="491" height="1024" alt="Screenshot 2026-10-02 at 9 02 36 PM" src="https://github.com/user-attachments/assets/ff917a3d-89ba-4390-a5fb-29dfb1127868" />
+<img width="1710" height="1112" alt="Screenshot 2026-10-02 at 9 01 30 PM" src="https://github.com/user-attachments/assets/ae971ddc-0ecd-4165-87d9-706579759bb4" />
 
+<img width="491" height="1024" alt="Screenshot 2026-10-02 at 9 02 36 PM" src="https://github.com/user-attachments/assets/4301f2d6-0af7-4d49-b926-3d45165b2f0f" />
+
+<img width="489" height="916" alt="Screenshot 2026-10-02 at 9 03 38 PM" src="https://github.com/user-attachments/assets/b4daaf23-84dc-4e60-a5ed-6bb6efa562ec" />
 
