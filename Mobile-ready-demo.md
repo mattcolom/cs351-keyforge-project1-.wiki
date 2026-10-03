@@ -37,7 +37,6 @@ Bootstrap CSS controls how the navigation looks at each breakpoint, while React 
 - [Bootstrap grid documentation](https://getbootstrap.com/docs/5.3/layout/grid/)
 - [Bootstrap navbar documentation](https://getbootstrap.com/docs/5.3/components/navbar/)
 
-## Screenshots
 
 The screenshots below show the wide layout, narrow layout with the menu closed, and narrow layout with the vertical menu open.
 
